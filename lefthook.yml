@@ -1,0 +1,5 @@
+pre-commit:
+  commands:
+    terraform-fmt:
+      glob: "*.tf"
+      run: terraform fmt -check -recursive {staged_files}
