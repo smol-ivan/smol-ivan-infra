@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars (git-ignored) and adjust.
+
+domain_name  = "TUDOMINIO.com"
+budget_email = "you@example.com"
+
+# Recreate every record that exists in Namecheap BEFORE changing nameservers.
+# Use name = "" for the zone root.
+dns_records = {
+  # Portfolio, currently served from an EC2 instance.
+  # root_a = {
+  #   name    = ""
+  #   type    = "A"
+  #   ttl     = 300
+  #   records = ["203.0.113.10"]
+  # }
+
+  # Mail (values below are examples; copy the ones from your mail provider).
+  # mx = {
+  #   name    = ""
+  #   type    = "MX"
+  #   ttl     = 3600
+  #   records = ["10 mx1.example.net", "20 mx2.example.net"]
+  # }
+}
